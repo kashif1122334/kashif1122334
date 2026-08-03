@@ -1,16 +1,29 @@
-## Hi there 👋
+# Muhammad Kashif
 
-<!--
-**kashif1122334/kashif1122334** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Unity Game Developer
 
-Here are some ideas to get you started:
+I build mobile games with Unity and C#, working across full development cycles — gameplay mechanics, 2D/3D systems, and UI implementation. I integrate Google AdMob and Firebase SDK for monetization and performance, and I'm currently exploring startup and app development on the side.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+- **Game Development:** Unity Engine, C#, gameplay mechanics, 2D/3D systems, UI implementation
+- **Monetization & Backend:** Google AdMob, Firebase SDK
+- **Other:** Problem Solving, Time Management
+
+## Projects
+
+- **[Fit Craft](https://play.google.com/store/apps/details?id=com.Picatrebax.FitCraft)** — Puzzle game with gamification elements to boost user engagement.
+- **[Brick Breaker Classic](https://play.google.com/store/apps/details?id=com.tunupgames.brickclassic)** — Arcade game, optimized for performance across a range of mobile devices.
+- **[Catch & Avoid](https://soulful-game.itch.io/catch-and-avoid)** — Arcade-style WebGL game.
+
+## Education
+
+B.S. in Computer Science — Capital University of Science and Technology (Expected 2029)
+
+## Languages
+
+English (Fluent) · Urdu (Fluent)
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/muhammad-kashif-97718432b/) · [Email](mailto:kashifnasir04@gmail.com)
