@@ -12,6 +12,7 @@ I build mobile games with Unity and C#, working across full development cycles �
 
 ## Projects
 
+- **[Splash Brush Zone](https://play.google.com/store/apps/details?id=com.cranberry.splashbrushzone)** — Relaxing color-by-number puzzle game with unlockable brush skins and an art gallery.
 - **[Fit Craft](https://play.google.com/store/apps/details?id=com.Picatrebax.FitCraft)** — Puzzle game with gamification elements to boost user engagement.
 - **[Brick Breaker Classic](https://play.google.com/store/apps/details?id=com.tunupgames.brickclassic)** — Arcade game, optimized for performance across a range of mobile devices.
 - **[Catch & Avoid](https://soulful-game.itch.io/catch-and-avoid)** — Arcade-style WebGL game.
